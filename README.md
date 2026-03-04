@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Brenda 👋
 
-<!--
-**brendamutea/brendamutea** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Reinsurance pro moving into cybersecurity. Applying risk analysis to defend digital systems. Building blue team & defense skills. Always improving.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Skills
+- **Operating Systems:** Kali Linux, Windows
+- **Networking:** Nmap, Wireshark
+- **Languages:** Python (learning)
+- **Tools:** Burp Suite, Metasploit (learning)
+
+---
+
+## 📚 Currently Learning
+- CompTIA Security+
+- TryHackMe — Pre-Security Path
+- Python scripting for security
+- Blue team fundamentals
+
+---
+
+## 🔐 Projects
+*Projects coming soon — check back regularly!*
+
+---
+
+## 🏅 Certifications
+- [ ] CompTIA Security+ *(in progress)*
+- [ ] eJPT — eLearnSecurity Junior Penetration Tester
+- [ ] CompTIA Network+
+
+---
+
+## 📫 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/brendakarimi/
